@@ -1,6 +1,6 @@
 # Hi, I’m yimi528 🎙️
 
-I build **real-time voice agents** and **coding agents**. I’m especially interested in **agent evaluation**.
+I build **real-time voice agents** and **coding agents**. I’m especially interested in **agent evaluation**. My research is in **computational chemistry**, where I use molecular simulations to study gas separation.
 
 🦋 I’m an **INFP** who builds things that talk. I spend a surprising amount of time thinking about when they should stay quiet.
 
@@ -28,18 +28,26 @@ I built **[CodeNode](https://github.com/yimi528/CodeNode)**, a desktop workbench
 
 [32 of 33 trials passed](https://github.com/yimi528/CodeNode#agent-evaluation) in one CodeNode evaluation. Then a review caught the grader accepting a wrong word count. That’s why I like digging into the traces behind a score. **Which wrong answers would still pass this test?**
 
-## Build the first case with me
+### Computational Chemistry · Gas adsorption and materials screening
+
+I screen **metal–organic frameworks (MOFs)** for gas separation. I’m looking for materials that capture plenty of CO₂ and very little of the gas we want to keep. With a limited simulation budget, **which materials should we test first?**
+
+What does that have to do with agent evaluation? A simulation can finish successfully even when the molecular geometry is wrong. I built **[RASPA-Skill](https://github.com/yimi528/RASPA-Skill)** to help agents check simulation inputs and verify which conditions RASPA3 actually used.
+
+## Let’s collaborate
 
 I’d love to work with people building speech interfaces, agent runtimes, or evals. Bring a tricky interaction. I’ll help turn it into a reproducible test with a trace we can both inspect.
+
+Into molecular simulation or scientific software? [Join the RASPA-Skill discussion](https://github.com/yimi528/RASPA-Skill/discussions/12). We can test the checks on synthetic examples without a cluster.
 
 **[Say hi in an issue →](https://github.com/yimi528/yimi528/issues/new)** A two-line example is plenty. What did you say, and what did you wish the agent had done? English or Chinese is welcome.
 
 <details>
-<summary><b>中文介绍 · 正在寻找 Voice Agent、Coding Agent 和评测方向的合作者</b></summary>
+<summary><b>中文介绍 · 语音 Agent、编程 Agent、评测与计算化学</b></summary>
 
 ## 你好，我是 yimi528 🎙️
 
-我主要做 **实时语音 Agent**，也做 **Coding Agent**，尤其关注 **Agent 评测**。
+我主要做 **实时语音 Agent**，也做 **Coding Agent**，尤其关注 **Agent 评测**。我的科研方向是 **计算化学**，用分子模拟研究气体分离。
 
 🦋 我是个 **INFP**。说来也巧，明明在教 Agent 说话，我却花了好多时间琢磨它什么时候该安静。
 
@@ -65,9 +73,17 @@ I’d love to work with people building speech interfaces, agent runtimes, or ev
 
 CodeNode 有一次评测，[33 次试验里有 32 次通过了当时的检查](https://github.com/yimi528/CodeNode#agent-evaluation)。复核时却发现，单词数明明数错了，评分器也给了通过。我喜欢顺着执行轨迹往回查。**还有哪些错误答案，也能过这道题？**
 
-### 一起做第一个案例
+### 计算化学 · 气体吸附与材料筛选
+
+我用分子模拟筛选 **金属有机框架材料（MOF）**。理想的材料能大量吸附 CO₂，同时尽量少吸附混合气中需要保留的组分。**计算资源有限时，该优先模拟哪些材料？**
+
+这和 Agent 评测有什么关系？哪怕分子的几何参数填错了，模拟也可能正常跑完。我做了 **[RASPA-Skill](https://github.com/yimi528/RASPA-Skill)**，让 Agent 在模拟前检查输入，跑完后再从 RASPA3 的输出里核对实际计算条件。
+
+### 一起合作
 
 如果你在做实时语音、Agent 运行时或评测，我很想和你一起把一次不太顺利的对话变成可复现的测试，再对着执行记录找出问题。
+
+如果你做分子模拟或科学计算软件，欢迎来 [RASPA-Skill 讨论区](https://github.com/yimi528/RASPA-Skill/discussions/12) 一起设计检查用例。用合成数据就能开始，不需要超算账号。
 
 **[来开个 Issue 打声招呼吧 →](https://github.com/yimi528/yimi528/issues/new)** 两句话就够了。你当时说了什么？你希望它怎么做？中英文都可以。
 
